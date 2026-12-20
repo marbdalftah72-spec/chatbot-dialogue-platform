@@ -1,0 +1,373 @@
+{
+  "intents": [
+    {
+      "name": "greeting",
+      "examples": [
+        "hello",
+        "hi",
+        "hey there",
+        "good morning",
+        "good afternoon",
+        "good evening",
+        "hello there",
+        "hi bot"
+      ],
+      "keywords": [
+        "hello",
+        "hi",
+        "hey",
+        "good morning"
+      ],
+      "responses": [
+        "Hello! How can I help you today?",
+        "Hi there! What can I do for you?",
+        "Hello{name_part}! How can I help?"
+      ],
+      "required_slots": [],
+      "description": "Greet the user"
+    },
+    {
+      "name": "goodbye",
+      "examples": [
+        "bye",
+        "goodbye",
+        "see you later",
+        "see you soon",
+        "good night",
+        "bye bye"
+      ],
+      "keywords": [
+        "bye",
+        "goodbye",
+        "see you"
+      ],
+      "responses": [
+        "Goodbye! Have a great day.",
+        "See you soon!"
+      ],
+      "required_slots": [],
+      "description": "End conversation"
+    },
+    {
+      "name": "help",
+      "examples": [
+        "help",
+        "what can you do",
+        "show me options",
+        "i need help",
+        "menu",
+        "commands",
+        "what do you do"
+      ],
+      "keywords": [
+        "help",
+        "menu",
+        "options",
+        "commands"
+      ],
+      "responses": [
+        "I can chat, answer questions, do calculations, remember your name, and track a conversation. Try: 'calculate 12 * 8', 'my name is Ada', or 'tell me a joke'."
+      ],
+      "required_slots": [],
+      "description": "Show capabilities"
+    },
+    {
+      "name": "thanks",
+      "examples": [
+        "thank you",
+        "thanks",
+        "thanks a lot",
+        "thank you so much",
+        "great thanks"
+      ],
+      "keywords": [
+        "thank",
+        "thanks"
+      ],
+      "responses": [
+        "You are welcome!",
+        "Anytime! Happy to help."
+      ],
+      "required_slots": [],
+      "description": "Thank the bot"
+    },
+    {
+      "name": "joke",
+      "examples": [
+        "tell me a joke",
+        "make me laugh",
+        "say something funny",
+        "joke please",
+        "another joke"
+      ],
+      "keywords": [
+        "joke",
+        "funny",
+        "laugh"
+      ],
+      "responses": [
+        "Why do programmers prefer dark mode? Because light attracts bugs.",
+        "I told my computer I needed a break, and it said: no problem, I will go to sleep.",
+        "Why did the developer go broke? Because they used up all their cache."
+      ],
+      "required_slots": [],
+      "description": "Tell a joke"
+    },
+    {
+      "name": "name_introduction",
+      "examples": [
+        "my name is ada",
+        "call me sam",
+        "i am alex",
+        "my name is maria"
+      ],
+      "keywords": [
+        "my name is",
+        "call me"
+      ],
+      "responses": [
+        "Nice to meet you, {name}! I will remember that."
+      ],
+      "required_slots": [
+        "name"
+      ],
+      "description": "User shares name"
+    },
+    {
+      "name": "ask_name",
+      "examples": [
+        "what is my name",
+        "do you know my name",
+        "what do you call me"
+      ],
+      "keywords": [
+        "my name"
+      ],
+      "responses": [
+        "Your name is {name}.",
+        "You have not told me your name yet. What should I call you?"
+      ],
+      "required_slots": [],
+      "description": "Recall name"
+    },
+    {
+      "name": "calculate",
+      "examples": [
+        "calculate 2 plus 2",
+        "what is 12 times 8",
+        "compute 100 divided by 4",
+        "calculate 5 + 3"
+      ],
+      "keywords": [
+        "calculate",
+        "compute",
+        "plus",
+        "times",
+        "divided"
+      ],
+      "responses": [
+        "The result is {result}."
+      ],
+      "required_slots": [],
+      "description": "Arithmetic"
+    },
+    {
+      "name": "time_query",
+      "examples": [
+        "what time is it",
+        "current time",
+        "tell me the time",
+        "what is the time now"
+      ],
+      "keywords": [
+        "time"
+      ],
+      "responses": [
+        "The current time is {time}."
+      ],
+      "required_slots": [],
+      "description": "Current time"
+    },
+    {
+      "name": "date_query",
+      "examples": [
+        "what is the date",
+        "what day is it today",
+        "today date",
+        "current date"
+      ],
+      "keywords": [
+        "date",
+        "today"
+      ],
+      "responses": [
+        "Today is {date}."
+      ],
+      "required_slots": [],
+      "description": "Current date"
+    },
+    {
+      "name": "feedback",
+      "examples": [
+        "great job",
+        "that was helpful",
+        "excellent work",
+        "this is amazing",
+        "well done",
+        "i love this"
+      ],
+      "keywords": [
+        "great job",
+        "helpful",
+        "excellent",
+        "amazing"
+      ],
+      "responses": [
+        "Thank you for the kind feedback!"
+      ],
+      "required_slots": [],
+      "description": "Positive feedback"
+    },
+    {
+      "name": "complaint",
+      "examples": [
+        "this is terrible",
+        "that was wrong",
+        "i am unhappy",
+        "this does not work",
+        "awful experience",
+        "i hate this"
+      ],
+      "keywords": [
+        "terrible",
+        "awful",
+        "unhappy",
+        "wrong"
+      ],
+      "responses": [
+        "I am sorry about that. Tell me what went wrong and I will try to fix it."
+      ],
+      "required_slots": [],
+      "description": "Complaint"
+    },
+    {
+      "name": "affirm",
+      "examples": [
+        "yes",
+        "yeah",
+        "yep",
+        "sure",
+        "okay",
+        "correct",
+        "absolutely"
+      ],
+      "keywords": [
+        "yes",
+        "yeah",
+        "sure"
+      ],
+      "responses": [
+        "Great!"
+      ],
+      "required_slots": [],
+      "description": "Affirmation"
+    },
+    {
+      "name": "deny",
+      "examples": [
+        "no",
+        "nope",
+        "not really",
+        "never",
+        "incorrect"
+      ],
+      "keywords": [
+        "no",
+        "nope"
+      ],
+      "responses": [
+        "Understood."
+      ],
+      "required_slots": [],
+      "description": "Negation"
+    },
+    {
+      "name": "cancel",
+      "examples": [
+        "cancel",
+        "stop",
+        "forget it",
+        "never mind",
+        "abort"
+      ],
+      "keywords": [
+        "cancel",
+        "stop",
+        "forget it",
+        "never mind"
+      ],
+      "responses": [
+        "Okay, cancelled."
+      ],
+      "required_slots": [],
+      "description": "Cancel current flow"
+    },
+    {
+      "name": "weather_query",
+      "examples": [
+        "what is the weather",
+        "weather today",
+        "will it rain",
+        "temperature outside"
+      ],
+      "keywords": [
+        "weather",
+        "rain",
+        "temperature"
+      ],
+      "responses": [
+        "I do not have live weather data, but I can help with calculations, jokes, and conversation."
+      ],
+      "required_slots": [],
+      "description": "Weather (no live data)"
+    },
+    {
+      "name": "who_are_you",
+      "examples": [
+        "who are you",
+        "what are you",
+        "your name",
+        "are you a robot"
+      ],
+      "keywords": [
+        "who are you",
+        "robot"
+      ],
+      "responses": [
+        "I am a dialogue assistant built with the Chatbot Dialogue Platform."
+      ],
+      "required_slots": [],
+      "description": "Bot identity"
+    },
+    {
+      "name": "reminder",
+      "examples": [
+        "remind me to call",
+        "set a reminder",
+        "remind me tomorrow",
+        "create reminder"
+      ],
+      "keywords": [
+        "remind",
+        "reminder"
+      ],
+      "responses": [
+        "Reminder noted: {reminder}."
+      ],
+      "required_slots": [
+        "reminder"
+      ],
+      "description": "Set a reminder note"
+    }
+  ]
+}
