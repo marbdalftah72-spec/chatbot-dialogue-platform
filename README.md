@@ -224,3 +224,12 @@ project19-chatbot-dialogue-platform/
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+
+## 🖼️ Project Snapshot
+
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:11998e,100:38ef7d&height=160&section=header&text=Chatbot%20Dialogue%20Platform&fontSize=36&fontColor=ffffff&animation=fadeIn" alt="Chatbot Dialogue Platform cover" width="100%"/></p>
+
+<p align="center"><a href="https://github.com/marbdalftah72-spec/chatbot-dialogue-platform"><img src="https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=chatbot-dialogue-platform&theme=tokyonight&hide_border=true" alt="Chatbot Dialogue Platform card"/></a></p>
+
+<p align="center"><a href="https://marbdalftah72-spec.github.io/portfolio/">🌐 Portfolio</a> · <a href="https://github.com/marbdalftah72-spec">GitHub Profile</a></p>
