@@ -13,7 +13,7 @@ No third-party packages, no network calls, no API keys. Python 3.10+.
 ## Quick start
 
 ```bash
-cd project19-chatbot-dialogue-platform
+cd chatbot-dialogue-platform
 python3 -m chatbot_platform demo
 python3 -m chatbot_platform chat "hello there"
 python3 -m chatbot_platform chat --json "calculate 12 * 8"
